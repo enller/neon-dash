@@ -1,5 +1,5 @@
 // MONETAG_DIRECT_LINK_URL
-export const MONETAG_DIRECT_LINK_URL = 'https://otieu.com/4/example-direct-link';
+export const MONETAG_DIRECT_LINK_URL = 'https://uplcm.com/4/12462019';
 
 export function triggerMonetagDirectLink(): void {
   try {
